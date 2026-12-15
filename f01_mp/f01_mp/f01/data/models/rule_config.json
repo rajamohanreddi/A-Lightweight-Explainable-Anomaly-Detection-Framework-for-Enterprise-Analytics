@@ -1,0 +1,13 @@
+{
+  "transaction_amount_max": 500.0,
+  "transaction_frequency_max": 8.48,
+  "response_time_max": 302.46,
+  "cpu_utilization_max": 75.0,
+  "memory_utilization_max": 75.0,
+  "error_rate_max": 3.5,
+  "login_count_max": 10.0,
+  "request_volume_max": 400.0,
+  "network_volume_max": 2000.0,
+  "baseline_sample_size": 4200,
+  "computation_method": "percentile_98.0_and_3sigma_hybrid"
+}
